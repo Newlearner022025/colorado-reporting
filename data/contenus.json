@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-17T00:16:22.314Z",
+  "maj": "2026-12-17T13:19:52.728Z",
   "action": {
-    "cours": 70.01,
-    "variation": 0.02
+    "cours": 68.1,
+    "variation": -1.89
   },
   "chiffres": [
     {
@@ -37,6 +37,46 @@
     }
   ],
   "actualites": [
+    {
+      "date": "2026-11-30",
+      "categorie": "Événements",
+      "titre": "Participation à \"la Journée d’Intégration et de Gratitude 2026\" organisée par la fondation JADARA",
+      "extrait": "Dans le cadre de son engagement sociétal, COLORADO a participé à la Journée d’Intégration et de Gratitude 2026, organisée par la fondation JADARA le 31 octobre à la Faculté des...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.45.46.png",
+      "lien": "https://www.colorado.ma/corporate/fr/actualites/participation-la-journee-dintegration-et-de-gratitude-2026-organisee-par-la-fondation"
+    },
+    {
+      "date": "2026-07-11",
+      "categorie": "Entreprise",
+      "titre": "COLORADO réinvente son showroom de Marrakech",
+      "extrait": "COLORADO a renouvelé l’aménagement de son showroom de Marrakech afin d’offrir aux visiteurs une expérience de découverte plus immersive et inspirante.",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.53.40.png",
+      "lien": "https://www.colorado.ma/corporate/fr/actualites/colorado-reinvente-son-showroom-de-marrakech"
+    },
+    {
+      "date": "2026-07-03",
+      "categorie": "Entreprise",
+      "titre": "COLORADO obtient le label « Made in Morocco – صنع في المغرب »",
+      "extrait": "COLORADO rejoint la première promotion des entreprises distinguées par le label « Made in Morocco », une reconnaissance qui valorise le savoir-faire industriel national et la...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.23.51.png",
+      "lien": "https://www.colorado.ma/corporate/fr/actualites/colorado-obtient-le-label-made-morocco-sn-fy-lmgrb"
+    },
+    {
+      "date": "2026-06-05",
+      "categorie": "Entreprise",
+      "titre": "COLORADO obtient le label « جودة مضمونة »",
+      "extrait": "COLORADO annonce l’obtention du label « جودة مضمونة », délivré par l’Institut Marocain de Normalisation (IMANOR), pour une sélection de ses produits, à l’issue d’un audit...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.33.11.png",
+      "lien": "https://www.colorado.ma/corporate/fr/actualites/colorado-obtient-le-label-jwd-mdmwn"
+    },
+    {
+      "date": "2026-05-15",
+      "categorie": "Événements",
+      "titre": "COLORADO participe à la 4ᵉ édition du Forum International de la Chimie",
+      "extrait": "Placée sous le thème « La chimie, au cœur de l’intégration industrielle », cette 4ᵉ édition a constitué une belle occasion pour COLORADO de rencontrer les acteurs de l’...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.40.03.png",
+      "lien": "https://www.colorado.ma/corporate/fr/actualites/colorado-participe-la-4-edition-du-forum-international-de-la-chimie"
+    },
     {
       "date": "2024-07-20",
       "categorie": "Entreprise",
@@ -1742,6 +1782,46 @@
   ],
   "actualites_en": [
     {
+      "date": "2026-11-30",
+      "categorie": "Events",
+      "titre": "Participation in the \"2026 Integration and Gratitude Day\" organized by the JADARA Foundation",
+      "extrait": "As part of its commitment to social responsibility, COLORADO took part in the 2026 Integration and Gratitude Day, organized by the JADARA Foundation on October 31 at the...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.45.46.png",
+      "lien": "https://www.colorado.ma/corporate/en/news/participation-2026-integration-and-gratitude-day-organized-jadara-foundation"
+    },
+    {
+      "date": "2026-07-11",
+      "categorie": "Company",
+      "titre": "COLORADO Reinvents Its Marrakech Showroom",
+      "extrait": "COLORADO has revamped its Marrakech showroom to offer visitors a more immersive and inspiring discovery experience.",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.53.40.png",
+      "lien": "https://www.colorado.ma/corporate/en/news/colorado-reinvents-its-marrakech-showroom"
+    },
+    {
+      "date": "2026-07-03",
+      "categorie": "Company",
+      "titre": "COLORADO Obtains the “Made in Morocco – صنع في المغرب” Label",
+      "extrait": "COLORADO joins the first group of companies awarded the “Made in Morocco” label, a recognition that highlights national industrial expertise and the quality of Moroccan...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.23.51.png",
+      "lien": "https://www.colorado.ma/corporate/en/news/colorado-obtains-made-morocco-sn-fy-lmgrb-label"
+    },
+    {
+      "date": "2026-06-05",
+      "categorie": "Company",
+      "titre": "COLORADO Obtains the “جودة مضمونة” Label",
+      "extrait": "COLORADO announces that it has been awarded the “جودة مضمونة” label by the Moroccan Institute for Standardization (IMANOR) for a selection of its products, following a rigorous...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.33.11.png",
+      "lien": "https://www.colorado.ma/corporate/en/news/colorado-obtains-jwd-mdmwn-label"
+    },
+    {
+      "date": "2026-05-15",
+      "categorie": "Events",
+      "titre": "COLORADO Takes Part in the 4th Edition of the International Chemistry Forum",
+      "extrait": "Held under the theme “Chemistry at the Heart of Industrial Integration”, the 4th edition of the International Chemistry Forum provided COLORADO with a valuable opportunity to...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/screenshot_2026-12-17_at_10.40.03.png",
+      "lien": "https://www.colorado.ma/corporate/en/news/colorado-takes-part-4th-edition-international-chemistry-forum"
+    },
+    {
       "date": "2024-07-20",
       "categorie": "Company",
       "titre": "Renewal of the Tax Categorization Agreement with the DGI",
@@ -1951,19 +2031,19 @@
     },
     {
       "date": "2018-05-11",
-      "categorie": "Finance",
-      "titre": "Colorado's 2017 results",
-      "extrait": null,
-      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/capture_capsule_bourse.jpg",
-      "lien": "https://www.colorado.ma/corporate/en/news/colorados-2017-results"
-    },
-    {
-      "date": "2018-05-11",
       "categorie": "Company",
       "titre": "Authorised economic operator",
       "extrait": null,
       "image": "https://www.colorado.ma/corporate/sites/default/files/photos/operateur_economqiue_agree_actualites.jpg",
       "lien": "https://www.colorado.ma/corporate/en/news/authorised-economic-operator"
+    },
+    {
+      "date": "2018-05-11",
+      "categorie": "Finance",
+      "titre": "Colorado's 2017 results",
+      "extrait": null,
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/capture_capsule_bourse.jpg",
+      "lien": "https://www.colorado.ma/corporate/en/news/colorados-2017-results"
     },
     {
       "date": "2018-04-28",
