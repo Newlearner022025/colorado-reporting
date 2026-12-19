@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-19T05:23:20.175Z",
+  "maj": "2026-12-19T12:24:06.107Z",
   "action": {
-    "cours": 70,
-    "variation": 0.01
+    "cours": 69,
+    "variation": -0.99
   },
   "chiffres": [
     {
@@ -319,19 +319,19 @@
     },
     {
       "date": "2018-05-11",
-      "categorie": "Entreprise",
-      "titre": "Opérateur economique agréé",
-      "extrait": "Après avoir obtenu en 2012, le statut d’Opérateur agréé : simplification douanière,...",
-      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/operateur_economqiue_agree_actualites.jpg",
-      "lien": "https://www.colorado.ma/corporate/fr/actualites/operateur-economique-agree"
-    },
-    {
-      "date": "2018-05-11",
       "categorie": "Finance",
       "titre": "COLORADO présente ses résultats 2017",
       "extrait": null,
       "image": "https://www.colorado.ma/corporate/sites/default/files/photos/capture_capsule_bourse.jpg",
       "lien": "https://www.colorado.ma/corporate/fr/actualites/colorado-presente-ses-resultats-2017"
+    },
+    {
+      "date": "2018-05-11",
+      "categorie": "Entreprise",
+      "titre": "Opérateur economique agréé",
+      "extrait": "Après avoir obtenu en 2012, le statut d’Opérateur agréé : simplification douanière,...",
+      "image": "https://www.colorado.ma/corporate/sites/default/files/photos/operateur_economqiue_agree_actualites.jpg",
+      "lien": "https://www.colorado.ma/corporate/fr/actualites/operateur-economique-agree"
     },
     {
       "date": "2018-04-28",
